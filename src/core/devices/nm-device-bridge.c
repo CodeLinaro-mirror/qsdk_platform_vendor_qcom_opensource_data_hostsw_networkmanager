@@ -837,7 +837,8 @@ merge_bridge_vlan_default_pvid(NMPlatformBridgeVlan *vlans, guint *num_vlans, gu
 }
 
 void
-nm_device_reapply_bridge_port_properties(NMDevice *device)
+nm_device_reapply_bridge_port_properties(NMDevice *device) /**check
+keep list of vlan to add and delete */
 {
     NMDevice                     *self = device; /* for logging */
     NMSettingBridgePort          *s_bridge_port;

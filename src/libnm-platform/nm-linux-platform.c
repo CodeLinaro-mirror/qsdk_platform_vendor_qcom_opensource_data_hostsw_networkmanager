@@ -9962,7 +9962,7 @@ nla_put_failure:
     g_return_val_if_reached(FALSE);
 }
 
-static gboolean
+static gboolean /*MODIFY*/
 link_set_bridge_vlans(NMPlatform                 *platform,
                       int                         ifindex,
                       gboolean                    on_controller,
